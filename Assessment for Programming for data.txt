@@ -1,0 +1,10 @@
+Assessment for Programming for data analysis
+
+## IPYNB file will be the prac 1
+# Have to use regression Algorithm
+# missing values
+# Data Preprocessing
+# PM2.5 Prediction model
+# EDA
+# Version Control
+# Week4_S1_25_Pandas.ipynb
